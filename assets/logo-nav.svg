@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" role="img">
+<title>Cognify Digital</title>
+<defs>
+<linearGradient id="neonNav" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#00fff2"/>
+<stop offset="50%" stop-color="#8b2fff"/>
+<stop offset="100%" stop-color="#ff2bd6"/>
+</linearGradient>
+</defs>
+
+<circle cx="60" cy="60" r="45" fill="none" stroke="#ff2bd6" stroke-width="15" opacity="0.15" stroke-dasharray="214 34" transform="rotate(66 60 60)"/>
+<circle cx="60" cy="60" r="45" fill="none" stroke="#00fff2" stroke-width="10" opacity="0.22" stroke-dasharray="214 34" transform="rotate(66 60 60)"/>
+<circle cx="60" cy="60" r="45" fill="none" stroke="url(#neonNav)" stroke-width="6" stroke-linecap="round" stroke-dasharray="214 34" transform="rotate(66 60 60)"/>
+
+<circle cx="102.2" cy="44.4" r="6" fill="#ff2bd6" opacity="0.3"/>
+<circle cx="102.2" cy="44.4" r="3" fill="#ff2bd6"/>
+<circle cx="101.6" cy="77.1" r="6" fill="#00fff2" opacity="0.3"/>
+<circle cx="101.6" cy="77.1" r="3" fill="#00fff2"/>
+
+<rect x="106" y="53" width="14" height="14" rx="2" fill="#8b2fff" transform="rotate(45 113.4 60)"/>
+
+<text x="140" y="76" font-size="56" font-weight="500" font-family="sans-serif" fill="url(#neonNav)">COGNIFY</text>
+</svg>

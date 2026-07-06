@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" role="img">
+<title>Cognify Digital icon</title>
+<defs>
+<linearGradient id="neonFav" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#00fff2"/>
+<stop offset="50%" stop-color="#8b2fff"/>
+<stop offset="100%" stop-color="#ff2bd6"/>
+</linearGradient>
+</defs>
+
+<rect x="0" y="0" width="680" height="680" rx="48" fill="#070014"/>
+
+<circle cx="340" cy="340" r="170" fill="none" stroke="#ff2bd6" stroke-width="55" opacity="0.15" stroke-dasharray="807 128" transform="rotate(66 340 340)"/>
+<circle cx="340" cy="340" r="170" fill="none" stroke="#00fff2" stroke-width="38" opacity="0.22" stroke-dasharray="807 128" transform="rotate(66 340 340)"/>
+<circle cx="340" cy="340" r="170" fill="none" stroke="url(#neonFav)" stroke-width="23" stroke-linecap="round" stroke-dasharray="807 128" transform="rotate(66 340 340)"/>
+
+<circle cx="499" cy="281" r="21" fill="#ff2bd6" opacity="0.25"/>
+<circle cx="499" cy="281" r="12" fill="#ff2bd6"/>
+<circle cx="497" cy="405" r="21" fill="#00fff2" opacity="0.25"/>
+<circle cx="497" cy="405" r="12" fill="#00fff2"/>
+
+<rect x="517" y="315" width="51" height="51" rx="6" fill="#8b2fff" opacity="0.25" transform="rotate(45 542 340)"/>
+<rect x="527" y="325" width="30" height="30" rx="4" fill="#8b2fff" transform="rotate(45 542 340)"/>
+</svg>
